@@ -5,7 +5,7 @@
 ### 초기화면
 
 - 전부 출력: /api/allmenu
-
+``` json
 {
   "menu": [
       "menu_type": "main",  
