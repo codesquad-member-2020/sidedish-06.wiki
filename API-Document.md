@@ -6,11 +6,10 @@
 
 - 전부 출력: /api/allmenu
 
-``` json
 {
-  "statusCode": 200,
-  "menu_type": "main",  
-  "body": [
+  "menu": [
+      "menu_type": "main",  
+      "body": [
     {
       "detail_hash": "HBDEF",
       "image": "http://public.codesquad.kr/jk/storeapp/data/2d3f99a9a35601f4e98837bc4d39b2c8.jpg",
@@ -40,7 +39,7 @@
       "s_price": "5,000원"
     }
   ],    
-  "main_type": "soup",
+  "menu_type": "soup",
   "body": [
     {
       "detail_hash": "H72C3",
@@ -107,7 +106,8 @@
         
       ]
     }
-  ]
+  ]]
+  
 }
 ```
 
