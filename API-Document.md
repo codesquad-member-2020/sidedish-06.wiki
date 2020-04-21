@@ -6,7 +6,7 @@
 
 - 전부 출력: /api/allmenu
 
-```json
+``` json
 {
   "statusCode": 200,
   "menu_type": "main",  
@@ -117,7 +117,7 @@
 
 - 상세페이지 출력: api/detail/해시값
 
-```json
+``` json
 {
   "hash": "HBDEF",
   "data": {
