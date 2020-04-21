@@ -7,7 +7,7 @@
 - 전부 출력: /api/allmenu
 ``` json
 {
-  "menu": [
+  "menu": [{
       "menu_type": "main",  
       "body": [
     {
@@ -38,7 +38,8 @@
       "description": "달콤한 신야초발효액이 포인트!",
       "s_price": "5,000원"
     }
-  ],    
+  ]},    
+  {
   "menu_type": "soup",
   "body": [
     {
@@ -73,7 +74,8 @@
         "론칭특가"
       ]
     }
-  ],    
+  ]},    
+  {
   "menu_type": "side",
   "body": [
     {
@@ -106,8 +108,8 @@
         
       ]
     }
-  ]]
-  
+  ]}
+]
 }
 ```
 
