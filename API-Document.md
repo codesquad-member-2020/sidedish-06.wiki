@@ -5,6 +5,7 @@
 ## 로그인 화면
 
 - 로그인 링크
+
 https://github.com/login/oauth/authorize/?client_id=4946b46078dcaa5adfa6&scope=user
 
 
@@ -198,21 +199,21 @@ https://github.com/login/oauth/authorize/?client_id=4946b46078dcaa5adfa6&scope=u
 
 ### JSON 속성 설명
 
-| 속성           | 키                                   |
-| -------------- | ------------------------------------ |
-| menuType       | 상품 종류                          |
-| hash           | 상품 해시값                          |
-| image          | 상품 화면노출용 사진                 |
-| alt            | 상품 사진대체용 타이틀               |
-| delivery_type  | 배송 타입                            |
-| title          | 상품 이름                            |
-| description    | 상품 설명                            |
-| originPrice    | 상품 세일이전 가격 (없으면 null값표시)   |
-| salePrice      | 상품 세일가격 (없으면 null값표시)       |
-| badge          | 상품 상태표시                        |
-| top_image      | 상세페이지 탑 이미지                 |
-| thumb_image    | 상세페이지 썸네일 이미지             |
-| point          | 상품 적립포인트                      |
-| delivery_info  | 배송 정보                            |
-| delivery_fee   | 택배비                               |
-| detail_section | 상세페이지 함께하면 맛있는 상품 사진 |
+| 속성           | 키                                     |
+| -------------- | -------------------------------------- |
+| menuType       | 상품 종류                              |
+| hash           | 상품 해시값                            |
+| image          | 상품 화면노출용 사진                   |
+| alt            | 상품 사진대체용 타이틀                 |
+| delivery_type  | 배송 타입                              |
+| title          | 상품 이름                              |
+| description    | 상품 설명                              |
+| originPrice    | 상품 세일이전 가격 (없으면 null값표시) |
+| salePrice      | 상품 세일가격 (없으면 null값표시)      |
+| badge          | 상품 상태표시                          |
+| top_image      | 상세페이지 탑 이미지                   |
+| thumb_image    | 상세페이지 썸네일 이미지               |
+| point          | 상품 적립포인트                        |
+| delivery_info  | 배송 정보                              |
+| delivery_fee   | 택배비                                 |
+| detail_section | 상세페이지 함께하면 맛있는 상품 사진   |
