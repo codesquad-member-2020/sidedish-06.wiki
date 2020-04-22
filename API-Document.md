@@ -2,9 +2,10 @@
 
 
 
-## 로그인 화면(POST)
+## 로그인 화면
 
-- 로그인 OAuth 
+- 로그인 링크
+https://github.com/login/oauth/authorize/?client_id=4946b46078dcaa5adfa6&scope=user
 
 
 
