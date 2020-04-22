@@ -84,7 +84,7 @@
             ],
             "title": "[미노리키친] 규동 250g",
             "description": "일본인의 소울푸드! 한국인도 좋아하는 소고기덮밥",
-            "originPrice": "6,500",
+            "originPrice": "6,500원",
             "salePrice": "7,000원",
             "badge": [
                 "이벤트특가"
