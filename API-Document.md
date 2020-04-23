@@ -35,7 +35,7 @@ https://github.com/login/oauth/authorize/?client_id=4946b46078dcaa5adfa6&scope=u
 {
     "menuType": "밑반찬",
     "menuTypeTitle": "언제 먹어도 든든한 밑반찬",
-    "body": [
+    "data": [
         {
             "hash": "HBBCC",
             "image": "http://public.codesquad.kr/jk/storeapp/data/fdb0d5fcfb86e332505785225a6d9ade.jpg",
@@ -78,7 +78,7 @@ https://github.com/login/oauth/authorize/?client_id=4946b46078dcaa5adfa6&scope=u
 {
     "menuType": "밥과 함께",
     "menuTypeTitle": "언제 먹어도 든든한 반찬",
-    "body": [
+    "data": [
         {
             "hash": "HBDEF",
             "image": "http://public.codesquad.kr/jk/storeapp/data/2d3f99a9a35601f4e98837bc4d39b2c8.jpg",
@@ -122,7 +122,7 @@ https://github.com/login/oauth/authorize/?client_id=4946b46078dcaa5adfa6&scope=u
 {
     "menuType": "국.찌개",
     "menuTypeTitle": "김이 모락모락 국, 찌개",
-    "body": [
+    "data": [
         {
             "hash": "H72C3",
             "image": "http://public.codesquad.kr/jk/storeapp/data/d1fccf125f0a78113d0e06cb888f2e74.jpg",
