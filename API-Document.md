@@ -32,7 +32,8 @@
 
 ``` json
 {
-    "menuType": "side",
+    "menuType": "밑반찬",
+    "menuTypeTitle": "언제 먹어도 든든한 밑반찬",
     "body": [
         {
             "hash": "HBBCC",
@@ -74,7 +75,8 @@
 
 ```json
 {
-    "menuType": "main",
+    "menuType": "밥과 함께",
+    "menuTypeTitle": "언제 먹어도 든든한 반찬",
     "body": [
         {
             "hash": "HBDEF",
@@ -117,7 +119,8 @@
 
 ```json
 {
-    "menuType": "soup",
+    "menuType": "국.찌개",
+    "menuTypeTitle": "김이 모락모락 국, 찌개",
     "body": [
         {
             "hash": "H72C3",
@@ -200,6 +203,7 @@
 | 속성           | 키                                     |
 | -------------- | -------------------------------------- |
 | menuType       | 상품 종류                              |
+| menuTypeTitle  | 상품 종류 이름                         |
 | hash           | 상품 해시값                            |
 | image          | 상품 화면노출용 사진                   |
 | alt            | 상품 사진대체용 타이틀                 |
