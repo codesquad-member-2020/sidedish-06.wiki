@@ -163,8 +163,8 @@
 
 ``` json
 {
-  "hash": "HBDEF",
   "data": {
+    "hash": "HBDEF",
     "title": "[미노리키친] 규동 250g",
     "top_image": "http://public.codesquad.kr/jk/storeapp/data/detail/HBDEF/4cce011a4a352c22cd399a60271b4921.jpg",
     "thumb_images": [
