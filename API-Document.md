@@ -6,6 +6,7 @@
 
 - 로그인 링크
 
+https://github.com/login/oauth/authorize/?client_id=4946b46078dcaa5adfa6&scope=user%20public_repo
 
 
 
