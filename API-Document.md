@@ -163,7 +163,6 @@
 
 ``` json
 {
-  "data": {
     "hash": "HBDEF",
     "title": "[미노리키친] 규동 250g",
     "top_image": "http://public.codesquad.kr/jk/storeapp/data/detail/HBDEF/4cce011a4a352c22cd399a60271b4921.jpg",
@@ -191,7 +190,6 @@
       "http://public.codesquad.kr/jk/storeapp/data/detail/HBDEF/b2b3d0d2107ab91b16e0eb804cd84bc9.jpg",
       "http://public.codesquad.kr/jk/storeapp/data/detail/HBDEF/c0dd6887c9d9368604fc70d7fc3c4598.jpg"
     ]
-  }
 }
 ```
 
