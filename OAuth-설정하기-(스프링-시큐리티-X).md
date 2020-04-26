@@ -206,3 +206,4 @@ Resource User 로 부터 전달받은 code 값과 Client(내 서비스)가 사�
 - Github 공식문서
   - [OAuth 승인](https://developer.github.com/apps/building-oauth-apps/authorizing-oauth-apps/)
   - [scope 설정](https://developer.github.com/apps/building-oauth-apps/understanding-scopes-for-oauth-apps/#normalized-scopes)
+- 스프링 공식문서(스프링 시큐리티) https://spring.io/guides/tutorials/spring-boot-oauth2/
