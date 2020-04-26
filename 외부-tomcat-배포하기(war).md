@@ -160,4 +160,6 @@ cp ROOT.war /apache-tomcat-9.0.34/webapps
 
 - https://jang8584.tistory.com/72
 - 자바지기 동영상 https://www.youtube.com/watch?v=_GkOmt_3hjM&t=649s
-- Spring 공식문서 https://spring.io/blog/2014/03/07/deploying-spring-boot-applications
+- Spring 공식문서 
+  - https://spring.io/blog/2014/03/07/deploying-spring-boot-applications
+  - https://docs.spring.io/spring-boot/docs/current/reference/html/howto.html#howto-traditional-deployment
