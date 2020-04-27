@@ -33,6 +33,7 @@ https://github.com/login/oauth/authorize/?client_id=4946b46078dcaa5adfa6&scope=u
 
 ``` json
 {
+    "menuIndex": 0,
     "menuType": "밑반찬",
     "menuTypeTitle": "언제 먹어도 든든한 밑반찬",
     "data": [
@@ -76,6 +77,7 @@ https://github.com/login/oauth/authorize/?client_id=4946b46078dcaa5adfa6&scope=u
 
 ```json
 {
+    "menuIndex": 1,
     "menuType": "밥과 함께",
     "menuTypeTitle": "언제 먹어도 든든한 반찬",
     "data": [
@@ -120,6 +122,7 @@ https://github.com/login/oauth/authorize/?client_id=4946b46078dcaa5adfa6&scope=u
 
 ```json
 {
+    "menuIndex": 2,
     "menuType": "국.찌개",
     "menuTypeTitle": "김이 모락모락 국, 찌개",
     "data": [
