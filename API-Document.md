@@ -29,7 +29,7 @@ https://github.com/login/oauth/authorize/?client_id=4946b46078dcaa5adfa6&scope=u
 
 ### 밑반찬
 
-- 밑반찬 Api: /api/side
+- 밑반찬 Api: /api/menu/side
 
 ``` json
 {
@@ -78,7 +78,7 @@ https://github.com/login/oauth/authorize/?client_id=4946b46078dcaa5adfa6&scope=u
 
 ### 든든한 반찬
 
-- 든든한 반찬 Api: /api/main
+- 든든한 반찬 Api: /api/menu/main
 
 ```json
 {
@@ -128,7 +128,7 @@ https://github.com/login/oauth/authorize/?client_id=4946b46078dcaa5adfa6&scope=u
 
 ### 국. 반찬
 
-- 국. 반찬 Api: /api/soup
+- 국. 반찬 Api: /api/menu/soup
 
 ```json
 {
