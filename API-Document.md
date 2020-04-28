@@ -49,9 +49,14 @@ https://github.com/login/oauth/authorize/?client_id=4946b46078dcaa5adfa6&scope=u
             "description": "향긋한 유자향과 아삭한 연근",
             "originPrice": null,
             "salePrice": "6,500원",
-            "badge": []
-        },
-        {
+            "badge": [{
+                "badgeName":"론칭특가",
+                "badgeHexa": "#9676F7"
+                },
+                {
+                "badgeName":"이벤트특가",
+                "badgeHexa": "#E48276"
+            }],
             "hash": "HB9C1",
             "image": "http://public.codesquad.kr/jk/storeapp/data/043cf496f07899e7515f761e29d1ffa9.jpg",
             "alt": "[너의반찬] 미소된장 고추무침 200g",
@@ -93,9 +98,14 @@ https://github.com/login/oauth/authorize/?client_id=4946b46078dcaa5adfa6&scope=u
             "description": "일본인의 소울푸드! 한국인도 좋아하는 소고기덮밥",
             "originPrice": "6,500원",
             "salePrice": "7,000원",
-            "badge": [
-                "이벤트특가"
-            ]
+            "badge": [{
+                "badgeName":"론칭특가",
+                "badgeHexa": "#9676F7"
+                },
+                {
+                "badgeName":"이벤트특가",
+                "badgeHexa": "#E48276"
+            }]
         },
         {
             "hash": "HEDFB",
@@ -206,6 +216,7 @@ https://github.com/login/oauth/authorize/?client_id=4946b46078dcaa5adfa6&scope=u
 
 | 속성           | 키                                     |
 | -------------- | -------------------------------------- |
+| menuIndex      | 상품 인덱스                              |
 | menuType       | 상품 종류                              |
 | menuTypeTitle  | 상품 종류 이름                         |
 | hash           | 상품 해시값                            |
@@ -217,6 +228,8 @@ https://github.com/login/oauth/authorize/?client_id=4946b46078dcaa5adfa6&scope=u
 | originPrice    | 상품 세일이전 가격 (없으면 null값표시) |
 | salePrice      | 상품 세일가격 (없으면 null값표시)      |
 | badge          | 상품 상태표시                          |
+| badgeName       | 상태 표시 이름                              |
+| badgeHexa       | 상태 표시 색깔                              |
 | top_image      | 상세페이지 탑 이미지                   |
 | thumb_image    | 상세페이지 썸네일 이미지               |
 | point          | 상품 적립포인트                        |
